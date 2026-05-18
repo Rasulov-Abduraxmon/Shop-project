@@ -1,0 +1,657 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    width: 1360px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header-intro {
+    padding: 20px 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.street {
+
+    padding-left: 20px;
+    width: 582px;
+    height: 473px;
+    background-color: black;
+    margin: 0 auto;
+}
+
+.street-h1 {
+    margin-left: 25px;
+
+    color: white;
+    width: 383px;
+    height: 234px;
+    font-size: 117px;
+}
+
+
+.street-p {
+
+    color: white;
+    font-size: 20px;
+}
+
+
+.hero-section {
+    background-color: gray;
+    background-image: url("./images/bg.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-bottom: 280px;
+}
+
+.logo-img {
+    width: 121px;
+    height: 27px;
+
+}
+
+
+
+
+
+.link-list {
+    list-style-type: none;
+    gap: 100px;
+    align-items: center;
+    display: flex;
+
+}
+
+
+.a-11 {
+    color: white;
+    text-decoration-style: none;
+    text-decoration-line: none;
+    font-size: 18px;
+}
+
+.a-1 {
+    color: black;
+    text-decoration-style: none;
+    text-decoration-line: none;
+    font-size: 18px;
+
+}
+
+
+
+/* From Uiverse.io by joe-herbert */
+.cta {
+    border: none;
+    background: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding-bottom: 7px;
+    padding-left: 2px;
+    letter-spacing: 4px;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-right: 10px;
+    position: relative;
+}
+
+.cta::before {
+    content: "\21DD";
+    font-size: 28px;
+    position: absolute;
+    top: -12px;
+    right: -10px;
+    transform: translateX(100%);
+}
+
+.cta:active {
+    transform: scale(0.9);
+}
+
+.cta {
+    position: relative;
+    color: white;
+    padding-bottom: 10px;
+}
+
+.cta::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #FFFF;
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+}
+
+.cta:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+
+
+.button {
+    margin-left: 25px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.w-btn {
+    display: flex;
+    align-items: center;
+}
+
+
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 170px;
+}
+
+.text-box07 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+
+.text-wrapper {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text-wrapper2 {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text-wrapper3 {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text-wrapper4 {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.verify-text {
+    font-size: 24px;
+}
+
+
+.verify-p {
+    width: 240px;
+    height: 72px;
+    font-size: 16px;
+}
+
+.shop-list {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    list-style-type: none;
+    margin: 0;
+    padding-left: 0;
+}
+
+.price-btw {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+/* From Uiverse.io by Galahhad */
+/* tooltip settings 👇 */
+
+.copy {
+    /* button */
+    --button-bg: #353434;
+    --button-hover-bg: #464646;
+    --button-text-color: #CCCCCC;
+    --button-hover-text-color: #8bb9fe;
+    --button-border-radius: 10px;
+    --button-diameter: 36px;
+    --button-outline-width: 1px;
+    --button-outline-color: rgb(141, 141, 141);
+    /* tooltip */
+    --tooltip-bg: #f4f3f3;
+    --toolptip-border-radius: 4px;
+    --tooltip-font-family: Menlo, Roboto Mono, monospace;
+    /* 👆 this field should not be empty */
+    --tooltip-font-size: 12px;
+    /* 👆 this field should not be empty */
+    --tootip-text-color: rgb(50, 50, 50);
+    --tooltip-padding-x: 7px;
+    --tooltip-padding-y: 7px;
+    --tooltip-offset: 8px;
+    /* --tooltip-transition-duration: 0.3s; */
+    /* 👆 if you need a transition, 
+  just remove the comment,
+  but I didn't like the transition :| */
+}
+
+.copy {
+    box-sizing: border-box;
+    width: var(--button-diameter);
+    height: var(--button-diameter);
+    border-radius: var(--button-border-radius);
+    background-color: var(--button-bg);
+    color: var(--button-text-color);
+    border: none;
+    cursor: pointer;
+    position: relative;
+    outline: none;
+}
+
+.tooltip {
+    position: absolute;
+    opacity: 0;
+    visibility: 0;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    font: var(--tooltip-font-size) var(--tooltip-font-family);
+    color: var(--tootip-text-color);
+    background: var(--tooltip-bg);
+    padding: var(--tooltip-padding-y) var(--tooltip-padding-x);
+    border-radius: var(--toolptip-border-radius);
+    pointer-events: none;
+    transition: all var(--tooltip-transition-duration) cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.tooltip::before {
+    content: attr(data-text-initial);
+}
+
+.tooltip::after {
+    content: "";
+    position: absolute;
+    bottom: calc(var(--tooltip-padding-y) / 2 * -1);
+    width: var(--tooltip-padding-y);
+    height: var(--tooltip-padding-y);
+    background: inherit;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    z-index: -999;
+    pointer-events: none;
+}
+
+.copy svg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.checkmark {
+    display: none;
+}
+
+/* actions */
+
+.copy:hover .tooltip,
+.copy:focus:not(:focus-visible) .tooltip {
+    opacity: 1;
+    visibility: visible;
+    top: calc((100% + var(--tooltip-offset)) * -1);
+}
+
+.copy:focus:not(:focus-visible) .tooltip::before {
+    content: attr(data-text-end);
+}
+
+.copy:focus:not(:focus-visible) .clipboard {
+    display: none;
+}
+
+.copy:focus:not(:focus-visible) .checkmark {
+    display: block;
+}
+
+.copy:hover,
+.copy:focus {
+    background-color: var(--button-hover-bg);
+}
+
+.copy:active {
+    outline: var(--button-outline-width) solid var(--button-outline-color);
+}
+
+.copy:hover svg {
+    color: var(--button-hover-text-color);
+}
+
+
+.hero {
+    margin-top: 150px;
+}
+
+
+/* From Uiverse.io by felipesntr */
+.btn-btw {
+    font-size: 1rem;
+    padding: 0.8em 2em;
+    background-color: #000;
+    border: 3px solid yellow;
+    border-radius: 1em;
+    color: #fff;
+    font-weight: bolder;
+    transition: cubic-bezier(0.68, -0.55, 0.265, 1.55) 0.4s;
+    box-shadow: -5px 5px 0px 0px yellow;
+}
+
+
+.btn-btw {
+    margin-left: 500px;
+    margin-top: 80px;
+}
+
+.btn-btw:hover {
+    transform: translate(5px, -5px);
+}
+
+
+
+
+.text-center {
+    margin: 0 auto;
+    width: 271px;
+    height: 36px;
+    text-align: center;
+    font-size: 36px;
+}
+
+
+.hero-parent {
+    margin-top: 201px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+
+.text-center {
+    margin-bottom: 50px;
+}
+
+
+
+
+
+.adi-1 {
+    width: 530px;
+    height: 206px;
+    padding-bottom: 28px;
+    padding-right: 221px;
+    padding-left: 50px;
+    padding-top: 155px;
+    background-image: url("./last-1.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.adi-2 {
+    padding-bottom: 28px;
+    padding-right: 221px;
+    padding-left: 50px;
+    padding-top: 155px;
+    width: 530px;
+    height: 206px;
+    background-image: url("./last-2.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+
+.adi-3 {
+    padding-bottom: 28px;
+    padding-right: 221px;
+    padding-left: 50px;
+    padding-top: 155px;
+    width: 530px;
+    height: 206px;
+    background-image: url("./last-3.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+
+.h-777 {
+    color: white;
+    font-size: 24px;
+}
+
+
+.final-section {
+    margin-top: 72px;
+    background-image: url("./F-lastsection.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.final-h2 {
+    color: white;
+    font-size: 52px;
+    width: 418px;
+    height: 129px;
+}
+
+.final-h4 {
+    color: white;
+    font-size: 17px;
+    padding-top: 20px;
+}
+
+.last-parent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+
+/* From Uiverse.io by ercnersoy */
+.input {
+    border: none;
+    padding: 1rem;
+    border-radius: 1rem;
+    background: #e8e8e8;
+    box-shadow: 20px 20px 60px #c5c5c5,
+        -20px -20px 60px #ffffff;
+    transition: 0.3s;
+}
+
+.input:focus {
+    outline-color: #e8e8e8;
+    background: #e8e8e8;
+    box-shadow: inset 20px 20px 60px #c5c5c5,
+        inset -20px -20px 60px #ffffff;
+    transition: 0.3s;
+}
+
+
+
+
+/* From Uiverse.io by TCdesign-dev */
+.button-name {
+    margin-right: 10px;
+    align-items: center;
+    appearance: none;
+    background-color: #fcfcfd;
+    border-radius: 4px;
+    border-width: 0;
+    box-shadow:
+        rgba(45, 35, 66, 0.2) 0 2px 4px,
+        rgba(45, 35, 66, 0.15) 0 7px 13px -3px,
+        #d6d6e7 0 -3px 0 inset;
+    box-sizing: border-box;
+    color: #36395a;
+    cursor: pointer;
+    display: inline-flex;
+    height: 48px;
+    justify-content: center;
+    line-height: 1;
+    list-style: none;
+    overflow: hidden;
+    padding-left: 16px;
+    padding-right: 16px;
+    position: relative;
+    text-align: left;
+    text-decoration: none;
+    transition:
+        box-shadow 0.15s,
+        transform 0.15s;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    white-space: nowrap;
+    will-change: box-shadow, transform;
+    font-size: 18px;
+}
+
+.button-name:focus {
+    box-shadow:
+        #d6d6e7 0 0 0 1.5px inset,
+        rgba(45, 35, 66, 0.4) 0 2px 4px,
+        rgba(45, 35, 66, 0.3) 0 7px 13px -3px,
+        #d6d6e7 0 -3px 0 inset;
+}
+
+.button-name:hover {
+    box-shadow:
+        rgba(45, 35, 66, 0.3) 0 4px 8px,
+        rgba(45, 35, 66, 0.2) 0 7px 13px -3px,
+        #d6d6e7 0 -3px 0 inset;
+    transform: translateY(-2px);
+}
+
+.button-name:active {
+    box-shadow: #d6d6e7 0 3px 7px inset;
+    transform: translateY(2px);
+}
+
+
+
+
+
+.footer-f {
+    background-color: black;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+
+.links-ff {
+
+
+    padding-left: 30px;
+    gap: 27px;
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.shop-list2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    list-style-type: none;
+    margin: 0;
+    padding-left: 0;
+}
+
+
+.new-fsg {
+    width: 310px;
+    height: 480px;
+}
+
+.new-fsg2 {
+    width: 310px;
+    height: 480px;
+}
+
+.new-fsg3 {
+    width: 310px;
+    height: 480px;
+}
+
+.new-fsg4 {
+    width: 310px;
+    height: 480px;
+}
+
+.fsg-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    list-style-type: none;
+    margin: 0;
+    padding-left: 0;
+}
+
+.fsg-wrapper2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    list-style-type: none;
+    margin: 0;
+    padding-left: 0;
+}
+
+
+
+
+
+
+
+.final-lastparent {
+    display: flex;
+    color: white;
+}
+
+.h2a {
+    font-size: 60px;
+    padding-left: 370px;
+}
+
+.f-img {
+    padding-left: 370px;
+    padding-bottom: 10px;
+}
